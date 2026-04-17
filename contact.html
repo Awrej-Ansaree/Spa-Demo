@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spa Website</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Slick CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="50">
+    <!-- Header Section -->
+    <header id="header" class="header-wrapper">
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="/">
+                    <img src="/images/logo.png" class="img-fluid" alt="Logo">
+                </a>
+                <button class="navbar-toggler pe-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars-staggered mobile-nav-icon"></i>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <div class="navbar-content d-md-flex align-items-center justify-content-between">
+                        <ul class="navbar-nav text-start">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href="/index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">About Us</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Services
+                                </a>
+                                <ul class="dropdown-menu mt-4 rounded-0 border-0 shadow">
+                                    <li><a class="dropdown-item" href="/service-1.html">Stone Spa</a></li>
+                                    <li><a class="dropdown-item" href="#">Candle Massage</a></li>
+                                    <li><a class="dropdown-item" href="#">Mortor</a></li>
+                                    <li><a class="dropdown-item" href="#">Medicine</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Pricing</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Blog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Reviews</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#">Contact Us</a>
+                            </li>
+                        </ul>
+                        <button class="btn btn-primary primary-gradient-btn fs-5 px-3 py-2 rounded-5">BOOK NOW</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="breadcrumb-wrapper d-flex align-items-center" style="background-image:url(images/bg/bg-4.png)">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-xl-12 col-lg-12">
+                        <div class="breadcrumb-wrap text-left">
+                            <div class="breadcrumb-title">
+                                <h2>Contact Us</h2>
+                                <div class="breadcrumb-wrap">
+
+                                    <nav aria-label="breadcrumb">
+                                        <ol class="breadcrumb">
+                                            <li class="breadcrumb-item"><a href="index.html"
+                                                    style="color: var(--green-500);">Home</a></li>
+                                            <li class="breadcrumb-item active" aria-current="page">Contact Us</li>
+                                        </ol>
+                                    </nav>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-map container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6153.117684830685!2d84.87670154329614!3d27.014027624129298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39935440af3b59e3%3A0x5aa0411733213e6a!2sBirgunj%20GhantaGhar!5e0!3m2!1sen!2snp!4v1721930762368!5m2!1sen!2snp"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+
+        <!-- Make Appointment Section -->
+        <section id="appointment" class="appointment-wrapper">
+            <div class="container">
+                <div class="content">
+                    <div class="row row-cols-1 row-cols-md-2 gap-0 row-gap-5">
+                        <div class="col">
+                            <div class="appointment-form">
+                                <h2 class="mb-3">Make Appointment</h2>
+                                <p class="mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi, error?
+                                </p>
+                                <form>
+                                    <div class="row row-cols-1 row-cols-md-2 gap-0 row-gap-3 mb-3">
+                                        <div class="col">
+                                            <input type="text" class="form-control" placeholder="First name"
+                                                name="client-firstname">
+                                        </div>
+                                        <div class="col">
+                                            <input type="text" class="form-control" placeholder="Last name"
+                                                name="client-lastname">
+                                        </div>
+                                    </div>
+                                    <div class="row row-cols-1 row-cols-md-2 gap-0 row-gap-3 mb-3">
+                                        <div class="col">
+                                            <input type="text" class="form-control" placeholder="Phone Number"
+                                                name="client-phone">
+                                        </div>
+                                        <div class="col">
+                                            <select class="form-select" name="client-subject">
+                                                <option selected>Select Subject</option>
+                                                <option value="1">One</option>
+                                                <option value="2">Two</option>
+                                                <option value="3">Three</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <input type="datetime-local" class="form-control" name="client-visit-datetime">
+                                    </div>
+                                    <div class="mb-3">
+                                        <textarea class="form-control" placeholder="Your Message" id="client-msg"
+                                            style="height: 100px"></textarea>
+                                    </div>
+                                    <button type="submit" class="main-btn">Make Appointment</button>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="timing-location py-3 px-md-5">
+                                <div class="location">
+                                    <div class="d-flex align-items-center justify-content-start mb-2">
+                                        <i class="fas fa-location-dot"></i>
+                                        <h3>SPA & Beauty Shop</h3>
+                                    </div>
+                                    <p class="mb-2">52 Corso Magenta 20123 Milano, Italy.</p>
+                                    <p class="mb-2">+123 -45678-900</p>
+                                    <p class="mb-2">yourspa@info.com</p>
+                                </div>
+
+                                <div class="opening-times mt-3">
+                                    <div class="d-flex align-items-center justify-content-start mb-2">
+                                        <i class="fas fa-clock"></i>
+                                        <h3>Opening Hours</h3>
+                                    </div>
+                                    <p class="mb-2">Monday - Friday 09:00 - 23:00</p>
+                                    <p class="mb-2">Saturday 09:00 - 22:00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Section -->
+        <section class="clients-wrapper">
+            <div class="container">
+                <div class="clients-logo slider" data-aos="fade-up" data-aos-delay="100">
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="layer-img move-anim-two">
+            <img src="images/bg/footer.png" alt="">
+        </div>
+        <div class="container">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 gap-0 row-gap-5">
+                <div class="col">
+                    <h3 class="footer-title mb-4">About Us</h3>
+                    <p class="footer-text mb-4">
+                        Lorem ipsum dolor sit amet, consectetur adipi-scing elit, sed do eiusmod tempor incididunt
+                        ut labore et dolore magna aliqua.
+                    </p>
+                    <a href="booking.html" class="main-btn rounded-5"><i class="icofont-long-arrow-right"></i>Make
+                        Appointment</a>
+                </div>
+                <div class="col">
+                    <h3 class="footer-title mb-4">Newsletter Signup</h3>
+                    <p class="footer-text mb-4">
+                        Enter your email address to get latest updates and offers from us.
+                    </p>
+                    <form action="#" method="post">
+                        <div class="newsletter-form">
+                            <form action="">
+                                <div class="input-group">
+                                    <input type="text" class="form-control" placeholder="Enter your email">
+                                    <button type="submit" class="main-btn">Subscribe</button>
+                                </div>
+                            </form>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-md-4 col-lg-4 col-xl-3 offset-xl-1">
+                    <h3 class="footer-title mb-4">Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li class="mb-3">
+                            <i class="fas fa-location-dot"></i>
+                            <p class="ms-3">Address<br>Calibry, Florida 20304</p>
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-phone"></i>
+                            <p class="ms-3">Phone<br>+977 9800000000</p>
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-clock"></i>
+                            <p class="ms-3">Mon to Friday<br> 9:00 am to 7:00 pm</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <div class="container">
+                <div class="d-flex align-items-center justify-content-between flex-column flex-md-row">
+                    <p class="text"> &copy; 2024 <a href="#" target="_blank">Awrej Ansaree</a>. All Rights Reserved.</p>
+
+                    <div class="social-links">
+                        <a target="_blank" href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                        <a target="_blank" href="https://www.twitter.com/"><i class="fab fa-twitter"></i></a>
+                        <a target="_blank" href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+                        <a target="_blank" href="https://www.youtube.com/"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+    <!-- Back TO TOP -->
+    <a href="#" class="back-to-top d-flex align-items-center justify-content-center active">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <!-- Jquery JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Slick JS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

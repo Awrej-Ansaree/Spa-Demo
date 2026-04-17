@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spa Website</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Slick CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="50">
+    <!-- Header Section -->
+    <header id="header" class="header-wrapper">
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="/">
+                    <img src="/images/logo.png" class="img-fluid" alt="Logo">
+                </a>
+                <button class="navbar-toggler pe-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars-staggered mobile-nav-icon"></i>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <div class="navbar-content d-md-flex align-items-center justify-content-between">
+                        <ul class="navbar-nav text-start">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="/">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">About Us</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Services
+                                </a>
+                                <ul class="dropdown-menu mt-4 rounded-0 border-0 shadow">
+                                    <li><a class="dropdown-item" href="/service-1.html">Stone Spa</a></li>
+                                    <li><a class="dropdown-item" href="#">Candle Massage</a></li>
+                                    <li><a class="dropdown-item" href="#">Mortor</a></li>
+                                    <li><a class="dropdown-item" href="#">Medicine</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Pricing</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Blog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Reviews</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/contact.html">Contact Us</a>
+                            </li>
+                        </ul>
+                        <button class="btn btn-primary primary-gradient-btn fs-5 px-3 py-2 rounded-5">BOOK NOW</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="home-wrapper">
+            <!-- Animated Backgound Shapes -->
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+            <div class="shape shape-6"></div>
+
+            <!-- Home Content -->
+            <div class="container col-xxl-8 px-4 py-5" bis_skin_checked="1">
+                <div class="row row-cols-1 row-cols-md-2 g-5 mt-3 align-items-center flex-md-row-reverse"
+                    data-aos="fade-right" bis_skin_checked="1">
+                    <div class="col-12 col-sm-12 col-lg-6 banner-img" data-aos="fade-right" data-aos-delay="100"
+                        bis_skin_checked="1">
+                        <img src="/images/banner-1.png" class="d-block mx-lg-auto img-fluid" alt="Laptop and Phone"
+                            width="700" height="500" loading="lazy">
+                        <!-- rounded square shape -->
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="banner-img-bg">
+                            <path fill="#419c41"
+                                d="M47.4,-46.7C63.9,-30.9,81.5,-15.5,82,0.5C82.5,16.4,65.9,32.9,49.4,47.9C32.9,63,16.4,76.7,-1.9,78.5C-20.2,80.4,-40.4,70.5,-54.6,55.5C-68.7,40.4,-76.8,20.2,-74.2,2.6C-71.6,-15,-58.2,-29.9,-44.1,-45.6C-29.9,-61.4,-15,-77.8,0.3,-78.1C15.5,-78.4,30.9,-62.4,47.4,-46.7Z"
+                                transform="translate(100 100)" />
+                        </svg>
+                    </div>
+                    <div class="col-lg-6" bis_skin_checked="1">
+                        <h2 class="title display-5 lh-2 fw-bold mb-3">
+                            Find Your <span style="color: var(--green-500);"> Sanctuary </span>
+                        </h2>
+                        <p class="mb-3">
+                            Experience ultimate relaxation at [Your Spa Name], where luxury meets tranquility. Our
+                            expert team offers rejuvenating massages, revitalizing facials, and stunning nail care.
+                            Discover your oasis of calm and leave feeling refreshed and renewed.
+                        </p>
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-start" bis_skin_checked="1">
+                            <a href="#services" class="main-btn me-md-2">Explore Services</a>
+                            <a href="#booking" class="main-btn outline-btn">Make Appointment</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-wrapper">
+            <div class="shape-1 d-lg-block d-none">
+                <img src="/images/bg/shape-3.png" alt="">
+            </div>
+
+            <div class="container col-xxl-8 px-4 py-5" bis_skin_checked="1">
+                <h2 class="sub-title">Who We Are</h2>
+                <div class="row row-cols-1 row-cols-md-2 g-5 mt-3 align-items-center" bis_skin_checked="1">
+                    <div class="col banner-img" bis_skin_checked="1" data-aos="fade-right">
+                        <img src="/images/banner-2.png" class="d-block mx-lg-auto img-fluid" alt="About Image"
+                            loading="lazy">
+                        <div class="exprience">
+                            <svg version="1.0" xmlns="http://www.w3.org/2000/svg" width="196.000000pt"
+                                height="188.000000pt" viewBox="0 0 196.000000 188.000000"
+                                preserveAspectRatio="xMidYMid meet">
+                                <g transform="translate(0.000000,188.000000) scale(0.050000,-0.050000)" fill="#252525"
+                                    stroke="none">
+                                    <path d="M1670 3710 c-709 -191 -1537 -962 -1631 -1517 -69 -402 41 -1322 178
+                                        -1505 209 -276 1124 -669 1557 -668 417 2 1303 405 1683 767 611 582 578 1429
+                                       -86 2196 -502 580 -1177 869 -1701 727z">
+                                    </path>
+                                </g>
+                            </svg>
+                            <div class="years">
+                                <h2>
+                                    <span class="counter">20</span>+
+                                </h2>
+                                <p>Years Of Experts</p>
+                            </div>
+                        </div>
+                        <div class="shape-2 d-lg-block d-none">
+                            <img src="/images/bg/shape-1.png" alt="">
+                        </div>
+                        <div class="shape-3 d-lg-block d-none">
+                            <img src="/images/bg/leaf-4.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col" bis_skin_checked="1">
+                        <div class="content" data-aos="fade-up">
+                            <h2 class="title display-5 lh-2 fw-bold mb-3">
+                                The Essence Of Health & Vitality In One Place
+                            </h2>
+                            <p class="mb-3 fw-bold" style="color: black;">
+                                Welcome to [Your Spa Name], where relaxation meets luxury.
+                            </p>
+                            <p>
+                                Our skilled team offers a range of services, including soothing massages, rejuvenating
+                                facials, and stunning nail care, all designed to refresh and revitalize. Experience a
+                                sanctuary of peace and leave feeling your best. Join us for a moment of indulgence
+                                today!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-wrapper">
+            <div class="container py-5">
+                <div class="row justify-content-center">
+                    <div class="col-lg-7">
+                        <div class="section-title text-center pb-5" data-aos="fade-up">
+                            <h2 class="sub-title">Our Services</h2>
+                            <p class="text">
+                                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur repudiandae quam
+                                unde impedit maiores molestiae praesentium!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-3">
+                    <div class="col-lg-3 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="single-services services-color-1 text-center">
+                            <div class="services-icon">
+                                <svg version="1.0" xmlns="http://www.w3.org/2000/svg" width="167.000000pt"
+                                    height="147.000000pt" viewBox="0 0 167.000000 147.000000"
+                                    preserveAspectRatio="xMidYMid meet">
+                                    <g transform="translate(0.000000,147.000000) scale(0.050000,-0.050000)"
+                                        fill="#f1f1f1" stroke="none">
+                                        <path d="M1257 2920 c-50 -9 -109 -25 -130 -35 -20 -11 -95 -25 -165 -31 -523
+                                            -45 -900 -630 -953 -1477 -43 -680 253 -1056 996 -1266 720 -204 1195 -98
+                                            1691 377 805 772 854 1763 105 2149 -412 213 -1153 349 -1544 283z">
+                                        </path>
+                                    </g>
+                                </svg>
+                                <img src="/images/bg/stones.png" alt="">
+
+                            </div>
+                            <div class="services-content">
+                                <h4 class="services-title mb-3"><a href="#">Stone Spa</a></h4>
+                                <p class="text">Lorem ipsum dolor sitam etco snsetetur sadipscing elitr sed diam nonumy.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="single-services services-color-2 text-center">
+                            <div class="services-icon">
+                                <svg version="1.0" xmlns="http://www.w3.org/2000/svg" width="167.000000pt"
+                                    height="147.000000pt" viewBox="0 0 167.000000 147.000000"
+                                    preserveAspectRatio="xMidYMid meet">
+                                    <g transform="translate(0.000000,147.000000) scale(0.050000,-0.050000)"
+                                        fill="#f1f1f1" stroke="none">
+                                        <path d="M1257 2920 c-50 -9 -109 -25 -130 -35 -20 -11 -95 -25 -165 -31 -523
+                                            -45 -900 -630 -953 -1477 -43 -680 253 -1056 996 -1266 720 -204 1195 -98
+                                            1691 377 805 772 854 1763 105 2149 -412 213 -1153 349 -1544 283z">
+                                        </path>
+                                    </g>
+                                </svg>
+                                <img src="/images/bg/candles.png" alt="">
+
+                            </div>
+                            <div class="services-content">
+                                <h4 class="services-title mb-3"><a href="#">Candle Message</a></h4>
+                                <p class="text">Lorem ipsum dolor sitam etco snsetetur sadipscing elitr sed diam nonumy.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="single-services services-color-3 text-center">
+                            <div class="services-icon">
+                                <svg version="1.0" xmlns="http://www.w3.org/2000/svg" width="167.000000pt"
+                                    height="147.000000pt" viewBox="0 0 167.000000 147.000000"
+                                    preserveAspectRatio="xMidYMid meet">
+                                    <g transform="translate(0.000000,147.000000) scale(0.050000,-0.050000)"
+                                        fill="#f1f1f1" stroke="none">
+                                        <path d="M1257 2920 c-50 -9 -109 -25 -130 -35 -20 -11 -95 -25 -165 -31 -523
+                                            -45 -900 -630 -953 -1477 -43 -680 253 -1056 996 -1266 720 -204 1195 -98
+                                            1691 377 805 772 854 1763 105 2149 -412 213 -1153 349 -1544 283z">
+                                        </path>
+                                    </g>
+                                </svg>
+                                <img src="/images/bg/mortar.png" alt="">
+                            </div>
+                            <div class="services-content">
+                                <h4 class="services-title mb-3"><a href="#">Mortar</a></h4>
+                                <p class="text">Lorem ipsum dolor sitam etco snsetetur sadipscing elitr sed diam nonumy.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6" data-aos="fade-up" data-aos-delay="400">
+                        <div class="single-services services-color-4 text-center">
+                            <div class="services-icon">
+                                <svg version="1.0" xmlns="http://www.w3.org/2000/svg" width="167.000000pt"
+                                    height="147.000000pt" viewBox="0 0 167.000000 147.000000"
+                                    preserveAspectRatio="xMidYMid meet">
+                                    <g transform="translate(0.000000,147.000000) scale(0.050000,-0.050000)"
+                                        fill="#f1f1f1" stroke="none">
+                                        <path d="M1257 2920 c-50 -9 -109 -25 -130 -35 -20 -11 -95 -25 -165 -31 -523
+                                            -45 -900 -630 -953 -1477 -43 -680 253 -1056 996 -1266 720 -204 1195 -98
+                                            1691 377 805 772 854 1763 105 2149 -412 213 -1153 349 -1544 283z">
+                                        </path>
+                                    </g>
+                                </svg>
+                                <img src="/images/bg/medicine.png" alt="">
+
+                            </div>
+                            <div class="services-content">
+                                <h4 class="services-title mb-3"><a href="#">Medicine</a></h4>
+                                <p class="text">Lorem ipsum dolor sitam etco snsetetur sadipscing elitr sed diam nonumy.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing-wrapper">
+            <div class="container py-5">
+                <div class="row justify-content-center">
+                    <div class="col-lg-7">
+                        <div class="section-title text-center pb-5" data-aos="fade-up">
+                            <h2 class="sub-title">Our Packages</h2>
+                            <p class="text">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum delectus earum quae magnam
+                                cumque necessitatibus debitis.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="package_item pl_area">
+                                <img src="/images/pricing/pricing-1.png" alt />
+                                <h5>
+                                    <a href="javascript:void(0);">Makeup & Massage</a>
+                                    <span class="piborder"></span>
+                                    <span>from</span>
+                                    $50
+                                </h5>
+                                <p>20 mins Revitalize Facial</p>
+                            </div>
+                            <div class="package_item pl_area">
+                                <img src="/images/pricing/pricing-1.png" alt />
+                                <h5>
+                                    <a href="javascript:void(0);">Sauna relax</a>
+                                    <span class="piborder"></span>
+                                    <span>from</span>
+                                    $61
+                                </h5>
+                                <p>20 mins Revitalize Facial</p>
+                            </div>
+                            <div class="package_item pl_area">
+                                <img src="/images/pricing/pricing-1.png" alt />
+                                <h5>
+                                    <a href="javascript:void(0);">Geothermal spa</a>
+                                    <span class="piborder"></span>
+                                    <span>from</span>
+                                    $47
+                                </h5>
+                                <p>20 mins Revitalize Facial</p>
+                            </div>
+                            <div class="package_item pl_area">
+                                <img src="/images/pricing/pricing-1.png" alt />
+                                <h5>
+                                    <a href="javascript:void(0);">Backbone therapy</a>
+                                    <span class="piborder"></span>
+                                    <span>from</span>
+                                    $38
+                                </h5>
+                                <p>20 mins Revitalize Facial</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="package_item pr_area">
+                                <img src="/images/pricing/pricing-1.png" alt />
+                                <h5>
+                                    <a href="javascript:void(0);">Aroma therapy</a>
+                                    <span class="piborder"></span>
+                                    <span>from</span>
+                                    $55
+                                </h5>
+                                <p>20 mins Revitalize Facial</p>
+                            </div>
+                            <div class="package_item pr_area">
+                                <img src="/images/pricing/pricing-1.png" alt />
+                                <h5>
+                                    <a href="javascript:void(0);">Face facial</a>
+                                    <span class="piborder"></span>
+                                    <span>from</span>
+                                    $70
+                                </h5>
+                                <p>20 mins Revitalize Facial</p>
+                            </div>
+                            <div class="package_item pr_area">
+                                <img src="/images/pricing/pricing-1.png" alt />
+                                <h5>
+                                    <a href="javascript:void(0);">Body Massage</a>
+                                    <span class="piborder"></span>
+                                    <span>from</span>
+                                    $80
+                                </h5>
+                                <p>20 mins Revitalize Facial</p>
+                            </div>
+                            <div class="package_item pr_area">
+                                <img src="/images/pricing/pricing-1.png" alt />
+                                <h5>
+                                    <a href="javascript:void(0);">Massage therapy</a>
+                                    <span class="piborder"></span>
+                                    <span>from</span>
+                                    $60
+                                </h5>
+                                <p>20 mins Revitalize Facial</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Make Appointment Section -->
+        <section id="appointment" class="appointment-wrapper">
+            <div class="container">
+                <div class="content">
+                    <div class="row row-cols-1 row-cols-md-2 gap-0 row-gap-5">
+                        <div class="col appointment-form">
+                            <h2 class="mb-3">Make Appointment</h2>
+                            <p class="mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi, error?</p>
+                            <form>
+                                <div class="row row-cols-1 row-cols-md-2 gap-0 row-gap-3 mb-3">
+                                    <div class="col">
+                                        <input type="text" class="form-control" placeholder="First name"
+                                            name="client-firstname">
+                                    </div>
+                                    <div class="col">
+                                        <input type="text" class="form-control" placeholder="Last name"
+                                            name="client-lastname">
+                                    </div>
+                                </div>
+                                <div class="row row-cols-1 row-cols-md-2 gap-0 row-gap-3 mb-3">
+                                    <div class="col">
+                                        <input type="text" class="form-control" placeholder="Phone Number"
+                                            name="client-phone">
+                                    </div>
+                                    <div class="col">
+                                        <select class="form-select" name="client-subject">
+                                            <option selected>Select Subject</option>
+                                            <option value="1">One</option>
+                                            <option value="2">Two</option>
+                                            <option value="3">Three</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="datetime-local" class="form-control" name="client-visit-datetime">
+                                </div>
+                                <div class="mb-3">
+                                    <textarea class="form-control" placeholder="Your Message" id="client-msg"
+                                        style="height: 100px"></textarea>
+                                </div>
+                                <button type="submit" class="main-btn">Make Appointment</button>
+                            </form>
+                        </div>
+                        <div class="col">
+                            <div class="timing-location py-3 px-md-5">
+                                <div class="location">
+                                    <div class="d-flex align-items-center justify-content-start mb-2">
+                                        <i class="fas fa-location-dot"></i>
+                                        <h3>SPA & Beauty Shop</h3>
+                                    </div>
+                                    <p class="mb-2">52 Corso Magenta 20123 Milano, Italy.</p>
+                                    <p class="mb-2">+123 -45678-900</p>
+                                    <p class="mb-2">yourspa@info.com</p>
+                                </div>
+
+                                <div class="opening-times mt-3">
+                                    <div class="d-flex align-items-center justify-content-start mb-2">
+                                        <i class="fas fa-clock"></i>
+                                        <h3>Opening Hours</h3>
+                                    </div>
+                                    <p class="mb-2">Monday - Friday 09:00 - 23:00</p>
+                                    <p class="mb-2">Saturday 09:00 - 22:00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-wrapper">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-7" data-aos="fade-up">
+                        <div class="section-title text-center pb-5">
+                            <h2 class="sub-title">CUSTOMERS REVIEW</h2>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="testimonials-msg slider slider-for" data-aos="fade-up" data-aos-delay="100">
+                            <div class="slide">
+                                <p class="text-center">
+                                    <i class="fa-solid fa-quote-right"
+                                        style="font-size: 70px; color: var(--green-300);"></i>
+                                </p>
+                                <p class="text">
+                                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sit suscipit deleniti quia
+                                    deserunt officiis, earum libero ducimus. Laudantium, quisquam quod.
+                                </p>
+                                <h4>Naruto Uzumaki</h4>
+                                <span>Hokage</span>
+                            </div>
+                            <div class="slide">
+                                <p class="text-center">
+                                    <i class="fa-solid fa-quote-right"
+                                        style="font-size: 70px; color: var(--green-300);"></i>
+                                </p>
+                                <p class="text">
+                                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sit suscipit deleniti quia
+                                    deserunt officiis, earum libero ducimus. Laudantium, quisquam quod.
+                                </p>
+                                <h4>Xiao Yan</h4>
+                                <span>Fighter</span>
+                            </div>
+                            <div class="slide">
+                                <p class="text-center">
+                                    <i class="fa-solid fa-quote-right"
+                                        style="font-size: 70px; color: var(--green-300);"></i>
+                                </p>
+                                <p class="text">
+                                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sit suscipit deleniti quia
+                                    deserunt officiis, earum libero ducimus. Laudantium, quisquam quod.
+                                </p>
+                                <h4>Jiraiya</h4>
+                                <span>Master</span>
+                            </div>
+                            <div class="slide">
+                                <p class="text-center">
+                                    <i class="fa-solid fa-quote-right"
+                                        style="font-size: 70px; color: var(--green-300);"></i>
+                                </p>
+                                <p class="text">
+                                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sit suscipit deleniti quia
+                                    deserunt officiis, earum libero ducimus. Laudantium, quisquam quod.
+                                </p>
+                                <h4>Minato Namikaze</h4>
+                                <span>Yellow Flash</span>
+                            </div>
+                        </div>
+                        <div class="testimonials-img slider slider-nav" data-aos="fade-up" data-aos-delay="200">
+                            <div class="slide">
+                                <img decoding="async" src="/images/testimonials/testimonials-1.jpg"
+                                    style="width: 100px;">
+                            </div>
+                            <div class="slide">
+                                <img decoding="async" src="/images/testimonials/testimonials-2.jpg"
+                                    style="width: 100px;">
+                            </div>
+                            <div class="slide">
+                                <img decoding="async" src="/images/testimonials/testimonials-3.jpg"
+                                    style="width: 100px;">
+                            </div>
+                            <div class="slide">
+                                <img decoding="async" src="/images/testimonials/testimonials-4.jpg"
+                                    style="width: 100px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="team" class="team-wrapper">
+            <div class="container py-5">
+                <div class="row justify-content-center">
+                    <div class="col-lg-7" data-aos="zoom-in-up">
+                        <div class="section-title text-center pb-5" data-aos="fade-up">
+                            <h2 class="sub-title">Our Team</h2>
+                            <p class="text">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum delectus earum quae magnam
+                                cumque necessitatibus debitis.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+                                <div class="member" data-aos="fade-up" data-aos-delay="100">
+                                    <div class="member-img">
+                                        <img src="/images/team/team-1.jpg" class="img-fluid" alt="">
+                                        <div class="social">
+                                            <a href="#"><i class="fab fa-twitter"></i></a>
+                                            <a href="#"><i class="fab fa-facebook"></i></a>
+                                            <a href="#"><i class="fab fa-instagram"></i></a>
+                                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="member-info">
+                                        <h4>John Wick</h4>
+                                        <span>Chief Executive Officer</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+                                <div class="member" data-aos="fade-up" data-aos-delay="200">
+                                    <div class="member-img">
+                                        <img src="/images/team/team-2.jpg" class="img-fluid" alt="">
+                                        <div class="social">
+                                            <a href="#"><i class="fab fa-twitter"></i></a>
+                                            <a href="#"><i class="fab fa-facebook"></i></a>
+                                            <a href="#"><i class="fab fa-instagram"></i></a>
+                                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="member-info">
+                                        <h4>Emma Watson</h4>
+                                        <span>Manager</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+                                <div class="member" data-aos="fade-up" data-aos-delay="300">
+                                    <div class="member-img">
+                                        <img src="/images/team/team-3.jpg" class="img-fluid" alt="">
+                                        <div class="social">
+                                            <a href="#"><i class="fab fa-twitter"></i></a>
+                                            <a href="#"><i class="fab fa-facebook"></i></a>
+                                            <a href="#"><i class="fab fa-instagram"></i></a>
+                                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="member-info">
+                                        <h4>William Anderson</h4>
+                                        <span>CTO</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6 d-flex align-items-stretch">
+                                <div class="member" data-aos="fade-up" data-aos-delay="400">
+                                    <div class="member-img">
+                                        <img src="/images/team/team-4.jpg" class="img-fluid" alt="">
+                                        <div class="social">
+                                            <a href="#"><i class="fab fa-twitter"></i></a>
+                                            <a href="#"><i class="fab fa-facebook"></i></a>
+                                            <a href="#"><i class="fab fa-instagram"></i></a>
+                                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="member-info">
+                                        <h4>Amanda Jepson</h4>
+                                        <span>Accountant</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Client Section -->
+        <section class="clients-wrapper">
+            <div class="container">
+                <div class="clients-logo slider" data-aos="fade-up" data-aos-delay="100">
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                    <div class="slide">
+                        <img decoding="async" src="/images/clients/logo-1.png">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="layer-img move-anim-two">
+            <img src="images/bg/footer.png" alt="">
+        </div>
+        <div class="container">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 gap-0 row-gap-5">
+                <div class="col">
+                    <h3 class="footer-title mb-4">About Us</h3>
+                    <p class="footer-text mb-4">
+                        Lorem ipsum dolor sit amet, consectetur adipi-scing elit, sed do eiusmod tempor incididunt
+                        ut labore et dolore magna aliqua.
+                    </p>
+                    <a href="booking.html" class="main-btn rounded-5"><i class="icofont-long-arrow-right"></i>Make
+                        Appointment</a>
+                </div>
+                <div class="col">
+                    <h3 class="footer-title mb-4">Newsletter Signup</h3>
+                    <p class="footer-text mb-4">
+                        Enter your email address to get latest updates and offers from us.
+                    </p>
+                    <form action="#" method="post">
+                        <div class="newsletter-form">
+                            <form action="">
+                                <div class="input-group">
+                                    <input type="text" class="form-control" placeholder="Enter your email">
+                                    <button type="submit" class="main-btn">Subscribe</button>
+                                </div>
+                            </form>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-md-4 col-lg-4 col-xl-3 offset-xl-1">
+                    <h3 class="footer-title mb-4">Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li class="mb-3">
+                            <i class="fas fa-location-dot"></i>
+                            <p class="ms-3">Address<br>Calibry, Florida 20304</p>
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-phone"></i>
+                            <p class="ms-3">Phone<br>+977 9800000000</p>
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-clock"></i>
+                            <p class="ms-3">Mon to Friday<br> 9:00 am to 7:00 pm</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <div class="container">
+                <div class="d-flex align-items-center justify-content-between flex-column flex-md-row">
+                    <p class="text"> &copy; 2024 <a href="#" target="_blank">Awrej Ansaree</a>. All Rights Reserved.</p>
+
+                    <div class="social-links">
+                        <a target="_blank" href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                        <a target="_blank" href="https://www.twitter.com/"><i class="fab fa-twitter"></i></a>
+                        <a target="_blank" href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+                        <a target="_blank" href="https://www.youtube.com/"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+    <!-- Back TO TOP -->
+    <a href="#" class="back-to-top d-flex align-items-center justify-content-center active">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <!-- Jquery JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Slick JS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
